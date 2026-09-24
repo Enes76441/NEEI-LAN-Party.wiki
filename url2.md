@@ -14,3 +14,4 @@ Features
 12. Access to backend
 13. Access to the frontend
 14. Log In
+15. Access to the chat settings
