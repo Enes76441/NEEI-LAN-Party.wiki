@@ -9,3 +9,7 @@ Features
 7. Make Payment
 8. Access to the security logs
 9. Editing the web page
+10. Access to the game design
+11. Access to the software codes
+12. Access to backend
+13. Access to the frontend
