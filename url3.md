@@ -5,7 +5,7 @@
 It also should keep a menu for the other pages. This page have to be designed in a safe way to avoid any malware and manuel web attacks
 4. Scoreboard: For the results and players' scores. This scoreboard should have filters and refreshed in every time-period that's been decided by the manager.
 
-> Database Management System
+> Database Management System:
 1. Database Tables: For any update,delete or new information adding. 
 2. Database Charts: For the statistical indications that keeps the statistics of the attenders.
 3. Database Defender Procedure: The procedure has to be implemented in any bad action against the Lan-Party. It should be in a way that the first priority is the attenders privacy.
