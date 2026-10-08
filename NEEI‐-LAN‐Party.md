@@ -7,6 +7,6 @@ Para tal, o NEEI gostaria de obter um orçamento para o desenvolvimento um siste
 O software deve ainda permitir a consulta dos resultados de cada torneio, em tempo real e após cada torneio.
 [User List](url1),  [Feature List](url2)
 
-[System Requirements](url3)
-[Non-Functional Requirements](url4)
+[System Requirements](url3)\n
+[Non-Functional Requirements](url4)\n
 [User Requirements](url5)
